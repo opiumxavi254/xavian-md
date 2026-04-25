@@ -1,1 +1,1 @@
-web: python app.py
+web: java -jar target/xavian-md-1.0-SNAPSHOT.jar
